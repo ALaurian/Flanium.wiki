@@ -2,6 +2,8 @@
 
 The Engine class contains a method that will allow you to create your own Sequence, Flowchart or StateMachine.
 
+**No matter what, the Engine actions will always attempt to continue chronologically unless otherwise stated in Conditions or Actions.**
+
 The Engine class has the following `private` variables:
 
 - `Dictionary<object, object>` Output
