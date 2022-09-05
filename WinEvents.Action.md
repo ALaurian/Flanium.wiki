@@ -22,3 +22,15 @@ Mandatory Parameters|
 **Example:**
 
 `var screenshotPath = WinEvents.Action.ElementScreenshot(element, "C:\Users\MyUser\Desktop\myScreenshot.jpeg");`
+
+## GetText (`String`)
+
+This method will retrieve the text of the given element.
+		
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+`AutomationElement` element	|	`int` retries (default:15)
+ 	|	`double` retryInterval (default 1)
+
+**Example:**
+`var elementText = WinEvents.Action.GetText(element);
