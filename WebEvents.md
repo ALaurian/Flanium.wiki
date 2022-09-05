@@ -110,7 +110,7 @@ This method will find all the children of an element.
 Mandatory Parameters|
 --- 	|
 ChromeDriver chromeDriver
-WebElement element
+IWebElement element
 
 **Example:**
 
