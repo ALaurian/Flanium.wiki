@@ -49,3 +49,29 @@ string xPath	|	double retryInterval (default 1)
 **Example:**
 
 `var getElements = WinEvents.Search.FindElements(windowElement, "//*[@Name='OkButton']");`
+
+## FindElementInElement (`AutomationElement`)
+
+This method will search for an element inside of a given element using the provided XPath.
+		
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+AutomationElement element	|	int retries (default:15)
+string xPath	|	double retryInterval (default 1)
+
+**Example:**
+
+`var getElement = WinEvents.Search.FindElementInElement(windowElement, "//*[@Name='OkButton']");`
+
+## FindElementsInElement (`List<AutomationElement>`)
+
+This method will search for elements inside of a given element using the provided XPath.
+		
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+AutomationElement element	|	int retries (default:15)
+string xPath	|	double retryInterval (default 1)
+
+**Example:**
+
+`var getElements = WinEvents.Search.FindElementsInElement(windowElement, "//*[@Name='OkButton']");`
