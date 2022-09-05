@@ -105,7 +105,7 @@ Don't use a chainsaw to cut salmon.
 
 ## FindAllChildren (List`<IWebElement>`)
 
-This method will find all the children of an element.
+This method will find all the children of an element. For example, if an element with a **div** tag has 3 children and those 3 children have 9 children each, then this method will return only the 3 children of the **div** tag.
 	
 Mandatory Parameters|
 --- 	|
