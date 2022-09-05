@@ -71,7 +71,7 @@ Mandatory Parameters	|	Optional Parameters
 --- 	|	---
 ChromeDriver chromeDriver	| int retries (default 15)
 string XPath	|	int retryInterval (default 1)
-	|	string FrameType (default "iframe")
+ 	|	string FrameType (default "iframe")
 
 **Example:**
 
