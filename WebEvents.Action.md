@@ -131,4 +131,4 @@ IWebElement element	|
 
 **Example:**
 
-`WebEvents.Action.Highlight(chromeDriver, new List<string>() {"This is your alert text.", "This is another alert text."});`
+`WebEvents.Action.Highlight(chromeDriver, element);`
