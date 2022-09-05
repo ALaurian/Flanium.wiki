@@ -33,6 +33,7 @@ Mandatory Parameters|	Optional Parameters
  	|	`double` retryInterval (default 1)
 
 **Example:**
+
 `var elementText = WinEvents.Action.GetText(element);
 
 ## SendText (`Bool`)
@@ -46,4 +47,5 @@ Mandatory Parameters|	Optional Parameters
  | `bool` eventTrigger (default false)
 
 **Example:**
+
 `var sendText = WinEvents.Action.SendText(element, "The text I want to send.");
