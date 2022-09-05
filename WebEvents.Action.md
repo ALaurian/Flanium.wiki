@@ -119,3 +119,16 @@ List<string> acceptedAlertText	|	int retryInterval (default 1)
 **Example:**
 
 `WebEvents.Action.WaitForAlert(chromeDriver, new List<string>() {"This is your alert text.", "This is another alert text."});`
+
+## Highlight (`void`)
+
+This method will highlight the element you provide for the provided duration.
+	
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+ChromeDriver chromeDriver	|	int duration (default 3000)
+IWebElement element	|
+
+**Example:**
+
+`WebEvents.Action.Highlight(chromeDriver, new List<string>() {"This is your alert text.", "This is another alert text."});`
