@@ -32,7 +32,7 @@ IWebElement element
 
 This method will search for the element with the specified XPath recursively in all existing IFrames of the **currently active page**, it will make no effort to switch to any other windows, pages or tabs to search for the element with the specified XPath.
 
-**Warning: ** For this method there are no retries or retry intervals, it only executes once, and if it fails it will throw an Exception.
+**Warning:** For this method there are no retries or retry intervals, it only executes once, and if it fails it will throw an Exception.
 	
 Mandatory Parameters	|	Optional Parameters
 --- 	|	---
@@ -47,7 +47,7 @@ string XPath	|
 
 This method will search for the element with the specified XPath recursively in all existing IFrames of the **currently active page**, it will make effort to switch to every other windows, pages or tabs to search for the element with the specified XPath.
 	
-**Warning: ** For this method there are no retries or retry intervals, it only executes once, and if it fails it will throw an Exception.
+**Warning:** For this method there are no retries or retry intervals, it only executes once, and if it fails it will throw an Exception.
 
 Mandatory Parameters	|	Optional Parameters
 --- 	|	---
