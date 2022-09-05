@@ -99,7 +99,8 @@ The advanced constructor is just a shorthandle to avoid using multiple nested me
 
 However, the end result might not be as easily readable by a junior, observe the below example:
 
-            `var engine = new Engine(new Func<object, object>[]
+```csharp
+             var engine = new Engine(new Func<object, object>[]
                 {
                     (myAction) => WebEvents.Action.Click(new ChromeDriver(), "")
                 }, new Dictionary<string, Func<string>[]>()
@@ -109,5 +110,6 @@ However, the end result might not be as easily readable by a junior, observe the
                 new Dictionary<string, bool>()
                 {
                     {"myAction", true}
-                });`
+                });
+```
 
