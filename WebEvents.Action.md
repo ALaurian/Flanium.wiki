@@ -6,8 +6,8 @@ This method will trigger a hover event on the element it finds.
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default:15)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default:15)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -19,8 +19,8 @@ This method will search for an element in a web page until it can no longer find
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retryInterval (default 1)
-string xPath	|	
+`ChromeDriver` chromeDriver	|	`int` retryInterval (default 1)
+`string` xPath	|	
 
 **Example:**
 
@@ -32,8 +32,8 @@ This method will search for an element in a web page until it can no longer find
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 60)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 60)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -45,8 +45,8 @@ This method will search for either the text or the value of an element and retur
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -58,9 +58,9 @@ This method will set the value of an element.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
-string text	|
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
+`string` text	|
 
 **Example:**
 
@@ -72,9 +72,9 @@ This method will click on an element.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
-string text	|
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
+`string` text	|
 
 **Example:**
 
@@ -86,8 +86,8 @@ This method will close a tab containing a given URL.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string url	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` url	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -99,9 +99,9 @@ This method will close a tab containing a given URL, it also accepts an element 
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string url	|	int retryInterval (default 1)
-string elementXPath	|
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` url	|	`int` retryInterval (default 1)
+`string` elementXPath	|
 
 **Example:**
 
@@ -113,8 +113,8 @@ This method will wait for an alert to appear, then it will check the List of str
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-List<string> acceptedAlertText	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`List<string>` acceptedAlertText	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -126,8 +126,8 @@ This method will highlight the element you provide for the provided duration.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int duration (default 3000)
-IWebElement element	|
+`ChromeDriver` chromeDriver	|	`int` duration (default 3000)
+`IWebElement` element	|
 
 **Example:**
 
