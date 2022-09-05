@@ -15,7 +15,7 @@ They are very agile and powerful and I recommend you use them only as a last res
 
 **Don't use a chainsaw to cut salmon.**
 
-## Hover
+## Hover (IWebElement)
 
 This method will trigger a JavaScript hover event on the element it finds.
 		
@@ -26,9 +26,9 @@ string xPath	|	int retryInterval (default 1)
 
 **Example:**
 
-`WebEvents.WaitForeverElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`WebEvents.ActionJs.Hover(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## WaitForeverElementVanish
+## WaitForeverElementVanish (IWebElement)
 
 This method will search for an element in a web page until it can no longer find it, forever.
 	
@@ -39,9 +39,9 @@ string xPath	|
 
 **Example:**
 
-`WebEvents.Hover(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`WebEvents.ActionJs.WaitForeverElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## WaitElementVanish
+## WaitElementVanish (IWebElement)
 
 This method will search for an element in a web page until it can no longer find it.
 	
@@ -52,9 +52,9 @@ string xPath	|	int retryInterval (default 1)
 
 **Example:**
 
-`WebEvents.WaitElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`WebEvents.ActionJs.WaitElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## GetText
+## GetText (String)
 
 This method will search for either the text or the value of an element and return it.
 	
@@ -65,9 +65,9 @@ string xPath	|	int retryInterval (default 1)
 
 **Example:**
 
-`var textValue = WebEvents.GetText(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`var textValue = WebEvents.ActionJs.GetText(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## SetValue
+## SetValue (IWebElement)
 
 This method will set the value of an element.
 	
@@ -79,9 +79,9 @@ string text	|
 
 **Example:**
 
-`WebEvents.SetValue(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1", "myNewValue");`
+`WebEvents.ActionJs.SetValue(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1", "myNewValue");`
 
-## Click
+## Click (IWebElement)
 
 This method will click on an element.
 	
@@ -93,4 +93,19 @@ string text	|
 
 **Example:**
 
-`WebEvents.Click(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1", "myNewValue");`
+`WebEvents.ActionJs.Click(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1", "myNewValue");`
+
+# SearchJs
+
+## FindAllChildren (List<IWebElement>)
+
+This method will find all the children of an element.
+	
+Mandatory Parameters|
+--- 	|
+ChromeDriver chromeDriver
+WebElement element
+
+**Example:**
+
+`var allChildren = WebEvents.SearchJs.FindAllChildren(chromeDriver, element);`
