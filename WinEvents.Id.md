@@ -4,7 +4,7 @@ Using the ChromeDriverService as input, this method will return the process id o
 		
 Mandatory Parameters|
 --- 	|	
-ChromeDriverService driverService	|
+`ChromeDriverService` driverService	|
 
 **Example:**
 
@@ -16,7 +16,7 @@ This method will retrieve the Main Window Handle of the given process id, basica
 		
 Mandatory Parameters|
 --- 	|	
-int processId|
+`int` processId|
 
 **Example:**
 
