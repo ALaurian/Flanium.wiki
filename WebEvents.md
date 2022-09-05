@@ -115,3 +115,18 @@ IWebElement element
 **Example:**
 
 `var allChildren = WebEvents.SearchJs.FindAllChildren(chromeDriver, element);`
+
+## FindAllDescendants(List`<IWebElement>`)
+
+This method will find all the children of an element. For example, if an element with a **div** tag has 3 children and those 3 children have 9 children each, then this method will return the 3 children of the **div** tag as well as the other 9 children each for each of the children.
+
+**Warning:** This method can fail if there is a ShadowRoot present in the hierarchy.
+	
+Mandatory Parameters|
+--- 	|
+ChromeDriver chromeDriver
+IWebElement element
+
+**Example:**
+
+`var allChildren = WebEvents.SearchJs.FindAllChildren(chromeDriver, element);`
