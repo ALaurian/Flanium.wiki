@@ -49,3 +49,19 @@ Mandatory Parameters|	Optional Parameters
 **Example:**
 
 `var sendText = WinEvents.Action.SendText(element, "The text I want to send.");`
+
+## Click (`Bool`)
+
+This method will click a given element, there is a parameter to enable whether the mouse should move to the element before clicking it, or simulating the click.
+
+**Warning:** Simulating clicks might not always be supported by the element.
+		
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+`AutomationElement` element	|	`int` retries (default:15)
+  	|	`double` retryInterval (default 1)
+ | `bool` invoke (default false)
+
+**Example:**
+
+`var clickElement = WinEvents.Action.Click(element);`
