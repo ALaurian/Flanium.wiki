@@ -4,7 +4,7 @@ This method will take a screenshot of the desktop and save it to a path.
 		
 Mandatory Parameters|	
 --- 	|	
-string saveToPath	|
+`string` saveToPath	|
 
 **Example:**
 
@@ -16,8 +16,8 @@ This method will take a screenshot of an element and save it to a path.
 		
 Mandatory Parameters|	
 --- 	|
-AutomationElement element	|	
-string saveToPath	|
+`AutomationElement` element	|	
+`string` saveToPath	|
 
 **Example:**
 
