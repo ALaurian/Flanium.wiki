@@ -34,7 +34,7 @@ Mandatory Parameters|	Optional Parameters
 
 **Example:**
 
-`var elementText = WinEvents.Action.GetText(element);
+`var elementText = WinEvents.Action.GetText(element);`
 
 ## SendText (`Bool`)
 
@@ -48,4 +48,4 @@ Mandatory Parameters|	Optional Parameters
 
 **Example:**
 
-`var sendText = WinEvents.Action.SendText(element, "The text I want to send.");
+`var sendText = WinEvents.Action.SendText(element, "The text I want to send.");`
