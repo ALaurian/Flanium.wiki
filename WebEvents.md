@@ -103,7 +103,7 @@ They are very agile and powerful and I recommend you use them only as a last res
 
 Don't use a chainsaw to cut salmon.
 
-## FindAllChildren (List<IWebElement>)
+## FindAllChildren (List`<IWebElement>`)
 
 This method will find all the children of an element.
 	
