@@ -34,3 +34,16 @@ Mandatory Parameters|	Optional Parameters
 
 **Example:**
 `var elementText = WinEvents.Action.GetText(element);
+
+## SendText (`Bool`)
+
+This method will send text to an element, either by changing the text attribute of the element or by sending keys, the latter will trigger any event that the application might have when an user inserts a value in the element.
+		
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+`AutomationElement` element	|	`int` retries (default:15)
+`string` text 	|	`double` retryInterval (default 1)
+ | `bool` eventTrigger (default false)
+
+**Example:**
+`var sendText = WinEvents.Action.SendText(element, "The text I want to send.");
