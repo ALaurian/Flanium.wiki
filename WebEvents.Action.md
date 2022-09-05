@@ -106,3 +106,16 @@ string elementXPath	|
 **Example:**
 
 `WebEvents.Action.CloseTabAnchorable(chromeDriver, "https://www.google.com", "//input[text()='elementText']");`
+
+## WaitForAlert(`bool`)
+
+This method will wait for an alert to appear, then it will check the List of strings provided to match with the alert text, afterwards, if a match is found then the alert will be accepted, otherwise it will be dismissed.
+	
+Mandatory Parameters|	Optional Parameters
+--- 	|	 --- 
+ChromeDriver chromeDriver	|	int retries (default 15)
+List<string> acceptedAlertText	|	int retryInterval (default 1)
+
+**Example:**
+
+`WebEvents.Action.WaitForAlert(chromeDriver, new List<string>() {"This is your alert text.", "This is another alert text."});`
