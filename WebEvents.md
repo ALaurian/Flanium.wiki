@@ -129,7 +129,7 @@ IWebElement element
 
 **Example:**
 
-`var allChildren = WebEvents.SearchJs.FindAllDescendants(chromeDriver, element);`
+`var allDescendants= WebEvents.SearchJs.FindAllDescendants(chromeDriver, element);`
 
 ## FindWebElementByXPathWindowless(IWebElement)
 
@@ -144,7 +144,7 @@ string XPath	|
 
 **Example:**
 
-`var allChildren = WebEvents.SearchJs.FindWebElementByXPathWindowless(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`var element = WebEvents.SearchJs.FindWebElementByXPathWindowless(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
 ## FindWebElementByXPath(IWebElement)
 
@@ -157,4 +157,4 @@ string XPath	|
 
 **Example:**
 
-`var allChildren = WebEvents.SearchJs.FindWebElementByXPath(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
+`var element = WebEvents.SearchJs.FindWebElementByXPath(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
