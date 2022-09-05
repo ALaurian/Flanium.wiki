@@ -4,8 +4,8 @@ This method will retrieve the Window by using the given XPath.
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-string xPath	|	int retries (default:15)
- 	|	double retryInterval (default 1)
+`string` xPath	|	`int` retries (default:15)
+ 	|	`double` retryInterval (default 1)
 
 **Example:**
 
@@ -17,8 +17,8 @@ This method will retrieve the Windows by using the given XPath.
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-string xPath	|	int retries (default:15)
- 	|	double retryInterval (default 1)
+`string` xPath	|	`int` retries (default:15)
+ 	|	`double` retryInterval (default 1)
 
 **Example:**
 
@@ -30,8 +30,8 @@ This method will search for an element inside of a given Window using the provid
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-Window window	|	int retries (default:15)
-string xPath	|	double retryInterval (default 1)
+`Window` window	|	`int` retries (default:15)
+`string` xPath	|	`double` retryInterval (default 1)
 
 **Example:**
 
@@ -43,8 +43,8 @@ This method will search for elements inside of a given Window using the provided
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-Window window	|	int retries (default:15)
-string xPath	|	double retryInterval (default 1)
+`Window` window	|	`int` retries (default:15)
+`string` xPath	|	`double` retryInterval (default 1)
 
 **Example:**
 
@@ -56,8 +56,8 @@ This method will search for an element inside of a given element using the provi
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-AutomationElement element	|	int retries (default:15)
-string xPath	|	double retryInterval (default 1)
+`AutomationElement` element	|	`int` retries (default:15)
+`string` xPath	|	`double` retryInterval (default 1)
 
 **Example:**
 
@@ -69,8 +69,8 @@ This method will search for elements inside of a given element using the provide
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-AutomationElement element	|	int retries (default:15)
-string xPath	|	double retryInterval (default 1)
+`AutomationElement` element	|	`int` retries (default:15)
+`string` xPath	|	`double` retryInterval (default 1)
 
 **Example:**
 
