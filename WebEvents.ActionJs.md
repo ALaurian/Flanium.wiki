@@ -10,8 +10,8 @@ This method will trigger a JavaScript hover event on the element it finds.
 		
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default:15)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default:15)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -23,8 +23,8 @@ This method will search for an element in a web page until it can no longer find
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retryInterval (default 1)
-string xPath	|	
+`ChromeDriver` chromeDriver	|	`int` retryInterval (default 1)
+`string` xPath	|	
 
 **Example:**
 
@@ -36,8 +36,8 @@ This method will search for an element in a web page until it can no longer find
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 60)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 60)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -49,8 +49,8 @@ This method will search for either the text or the value of an element and retur
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
 
 **Example:**
 
@@ -62,9 +62,9 @@ This method will set the value of an element.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
-string text	|
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
+`string` text	|
 
 **Example:**
 
@@ -76,9 +76,9 @@ This method will click on an element.
 	
 Mandatory Parameters|	Optional Parameters
 --- 	|	 --- 
-ChromeDriver chromeDriver	|	int retries (default 15)
-string xPath	|	int retryInterval (default 1)
-string text	|
+`ChromeDriver` chromeDriver	|	`int` retries (default 15)
+`string` xPath	|	`int` retryInterval (default 1)
+`string` text	|
 
 **Example:**
 
