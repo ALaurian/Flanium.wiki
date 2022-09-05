@@ -97,3 +97,27 @@ Mandatory Parameters|	Optional Parameters
 **Example:**
 
 `var clickElement = WinEvents.Action.RightClick(element);`
+
+## SendKeys (`void`)
+
+This method will send a key **globally**, in whichever window is currently active.
+		
+Mandatory Parameters
+--- 	|	
+`VirtualKeyShort` keyShort	|
+
+**Example:**
+
+`WinEvents.Action.SendKeys(VirtualKeyShort.KEY_A);`
+
+## SendKeyCombination (`void`)
+
+This method will send a key combination **globally**, in whichever window is currently active.
+		
+Mandatory Parameters
+--- 	|	
+`VirtualKeyShort[]` keyShorts	|
+
+**Example:**
+
+`WinEvents.Action.SendKeyCombination(new VirtualKeyShort[] {VirtualKeyShort.CONTROL, VirtualKeyShort.KEY_C});`
