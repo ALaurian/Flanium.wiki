@@ -16,7 +16,7 @@ This method will retrieve the Main Window Handle of the given process id, basica
 		
 Mandatory Parameters|
 --- 	|	
-int processId	|
+int processId|
 
 **Example:**
 
