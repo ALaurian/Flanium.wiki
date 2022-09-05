@@ -97,6 +97,12 @@ string text	|
 
 # SearchJs
 
+This subclass contains all of the methods that interact with the browser in JavaScript.
+
+They are very agile and powerful and I recommend you use them only as a last resort.
+
+Don't use a chainsaw to cut salmon.
+
 ## FindAllChildren (List<IWebElement>)
 
 This method will find all the children of an element.
