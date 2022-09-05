@@ -61,7 +61,7 @@ There are also array methods that will allow you to insert actions, conditions o
 - `AddConditions`
 - `AddContinueOnErrors`
 
-There are also methods to Remove singular or multiple actions, conditions or continueonerrors.
+   There are also methods to Remove singular or multiple actions, conditions or continueonerrors.
 
 - `RemoveAction` - `RemoveActions`
 - `RemoveCondition` - `RemoveConditions`
@@ -75,21 +75,21 @@ These methods only accept the Action name, using the example above I can write t
 
 `machine.RemoveContinueOnError("ClickWebElement");`
 
-And now our machine only has one action in it, with no conditions or continueonerrors, if you want to remove in bulk, know that the bulk methods will want an array of strings that contain the names of the actions, conditions or continueonerrors.
+   And now our machine only has one action in it, with no conditions or continueonerrors, if you want to remove in bulk, know that the bulk methods will want an array of strings that contain the names of the actions, conditions or continueonerrors.
 
 ## Method acting
 
-The Engine class can act like you tell it to, for example:
+   The Engine class can act like you tell it to, for example:
 
 - `Stop();`
 - `Resume();`
 - `JumpTo();`
 
-The `Stop();` method can be used whenever during runtime to stop the engine execution and continue code execution afterwards.
+   The `Stop();` method can be used whenever during runtime to stop the engine execution and continue code execution afterwards.
 
-The `Resume();` method can be used to resume the engine execution from where it stopped, whenever during code execution you desire.
+   The `Resume();` method can be used to resume the engine execution from where it stopped, whenever during code execution you desire.
 
-The `JumpTo();` method can be used to tell the engine which line to jump to, all it requires is the name of the Action to jump to, like this:
+   The `JumpTo();` method can be used to tell the engine which line to jump to, all it requires is the name of the Action to jump to, like this:
 
 - `machine.JumpTo("ClickWebElement2");`
 
