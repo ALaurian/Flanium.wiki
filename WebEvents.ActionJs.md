@@ -4,7 +4,7 @@ They are very agile and powerful and I recommend you use them only as a last res
 
 **Don't use a chainsaw to cut salmon.**
 
-## Hover (IWebElement)
+## Hover (`IWebElement`)
 
 This method will trigger a JavaScript hover event on the element it finds.
 		
@@ -17,7 +17,7 @@ string xPath	|	int retryInterval (default 1)
 
 `WebEvents.ActionJs.Hover(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## WaitForeverElementVanish (IWebElement)
+## WaitForeverElementVanish (`IWebElement`)
 
 This method will search for an element in a web page until it can no longer find it, forever.
 	
@@ -30,7 +30,7 @@ string xPath	|
 
 `WebEvents.ActionJs.WaitForeverElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## WaitElementVanish (IWebElement)
+## WaitElementVanish (`IWebElement`)
 
 This method will search for an element in a web page until it can no longer find it.
 	
@@ -43,7 +43,7 @@ string xPath	|	int retryInterval (default 1)
 
 `WebEvents.ActionJs.WaitElementVanish(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## GetText (String)
+## GetText (`String`)
 
 This method will search for either the text or the value of an element and return it.
 	
@@ -56,7 +56,7 @@ string xPath	|	int retryInterval (default 1)
 
 `var textValue = WebEvents.ActionJs.GetText(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1");`
 
-## SetValue (IWebElement)
+## SetValue (`IWebElement`)
 
 This method will set the value of an element.
 	
@@ -70,7 +70,7 @@ string text	|
 
 `WebEvents.ActionJs.SetValue(chromeDriver, "//*[@id='wiki-wrapper']/div[1]/h1", "myNewValue");`
 
-## Click (IWebElement)
+## Click (`IWebElement`)
 
 This method will click on an element.
 	
