@@ -10,8 +10,8 @@ This method will find all the children of an element. For example, if an element
 	
 Mandatory Parameters|
 --- 	|
-ChromeDriver chromeDriver
-IWebElement element
+`ChromeDriver` chromeDriver
+`IWebElement` element
 
 **Example:**
 
@@ -25,8 +25,8 @@ This method will find all the children of an element. For example, if an element
 	
 Mandatory Parameters|
 --- 	|
-ChromeDriver chromeDriver
-IWebElement element
+`ChromeDriver` chromeDriver
+`IWebElement` element
 
 **Example:**
 
@@ -40,8 +40,8 @@ This method will search for the element with the specified XPath recursively in 
 	
 Mandatory Parameters	|	Optional Parameters
 --- 	|	---
-ChromeDriver chromeDriver	| string FrameType (default "iframe")
-string XPath	|
+`ChromeDriver` chromeDriver	| `string` FrameType (default "iframe")
+`string` XPath	|
 
 **Example:**
 
@@ -55,8 +55,8 @@ This method will search for the element with the specified XPath recursively in 
 
 Mandatory Parameters	|	Optional Parameters
 --- 	|	---
-ChromeDriver chromeDriver	| string FrameType (default "iframe")
-string XPath	|
+`ChromeDriver` chromeDriver	| `string` FrameType (default "iframe")
+`string` XPath	|
 
 **Example:**
 
@@ -69,9 +69,9 @@ This method will search for the element with the specified XPath recursively in 
 	
 Mandatory Parameters	|	Optional Parameters
 --- 	|	---
-ChromeDriver chromeDriver	| int retries (default 15)
-string XPath	|	int retryInterval (default 1)
- 	|	string FrameType (default "iframe")
+`ChromeDriver` chromeDriver	| `int` retries (default 15)
+`string` XPath	|	`int` retryInterval (default 1)
+ 	|	`string` FrameType (default "iframe")
 
 **Example:**
 
