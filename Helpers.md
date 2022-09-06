@@ -1,0 +1,1 @@
+As the name implies, this class is full of helper methods unrelated to Web or Win events, they are specialized QoL methods.
